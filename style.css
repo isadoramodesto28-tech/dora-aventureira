@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffc0cb; /* rosa */ 
+    color: black; /* texto preto */
+    padding: 50px;
+}
+
+h1 {
+    color: black;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: #ff69b4;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 250px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+#inicio img, #final img {
+    display: block;
+    margin: 0 auto 20px auto; /* centraliza na part de baixo da escrita */
+    border-radius: 10px; /* deixa com cantinhos arredondados */
+}
+

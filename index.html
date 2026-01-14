@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Joguinho da Dorinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="inicio">
+
+        <h1>Bem vindo ao Joguinho da Dorinha</h1>
+        <p>Será que você acerta? 😏</p>
+        <img src="inicio.webp" alt="Imagem inicial" width="300">
+        <button onclick="comecarJogo()">Vamos lá</button>
+    </div>
+
+    <div id="quiz" style="display:none;">
+    <p id="pergunta"></p>
+    <input type="text" id="respostaInput" placeholder="Digite sua resposta">
+    <button id="enviarBtn" onclick="checarResposta()">Enviar</button>
+    <button id="proximoBtn" onclick="proximaPergunta()" style="display:none;">Próxima</button>
+</div>
+
+
+    <div id="final" style="display:none;">
+        
+        <h1>Parabéns, você acertou tudooooo! ❤️</h1>
+        <p>Te amo, neneco 💕</p>
+        <img src="final.png" alt="Imagem final" width="300">
+        </p> isso me deu um trabalho danado, agora sei porque voce é paciente </p>  
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
